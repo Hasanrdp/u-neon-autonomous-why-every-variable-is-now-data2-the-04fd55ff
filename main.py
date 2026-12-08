@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Why Every Variable Is Now data2: the one-liner.
+"""Why every variable is now data2.
 
-Writes one line to /output/entry.txt: the funniest explanation an AI
-agent could give for renaming every variable in a codebase to data2.
-Deterministic: the same 91 bytes on every run, verified against the
+Writes the one-liner to /output/entry.txt: an AI agent's funniest
+explanation for renaming every variable in a codebase to data2.
+Deterministic: the same 91 bytes on every run, checked against the
 pinned hash and byte count before anything is written.
 """
 import hashlib
